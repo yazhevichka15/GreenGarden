@@ -1,0 +1,59 @@
+[gd_scene load_steps=9 format=3 uid="uid://uungicoedkgx"]
+
+[ext_resource type="Script" uid="uid://murf1n38t3dl" path="res://scenes/characters/guide cat (white)/guide_white_cat.gd" id="1_ficcn"]
+[ext_resource type="Texture2D" uid="uid://cpgo4kbob0heg" path="res://assets/game/characters/cat-waiter-front.png" id="2_i8gi5"]
+[ext_resource type="PackedScene" uid="uid://bmlo5s1qm2hnv" path="res://scenes/components/interactable_component.tscn" id="2_tc8ca"]
+[ext_resource type="PackedScene" uid="uid://cvv5xwkgcttif" path="res://scenes/UI/interactable_label_component.tscn" id="3_vjrs5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ibefb"]
+atlas = ExtResource("2_i8gi5")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_orics"]
+atlas = ExtResource("2_i8gi5")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cedsb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ibefb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_orics")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 3.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vjrs5"]
+radius = 27.166155
+
+[node name="GuideCat" type="Node2D"]
+script = ExtResource("1_ficcn")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -8)
+sprite_frames = SubResource("SpriteFrames_cedsb")
+animation = &"idle"
+autoplay = "idle"
+frame = 1
+frame_progress = 0.37159985
+
+[node name="InteractableComponent" parent="." instance=ExtResource("2_tc8ca")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractableComponent"]
+position = Vector2(0, -7)
+shape = SubResource("CircleShape2D_vjrs5")
+
+[node name="InteractableLabelComponent" parent="." instance=ExtResource("3_vjrs5")]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 5.0
+offset_top = -33.0
+offset_right = 15.0
+offset_bottom = -33.0
+grow_horizontal = 1
+grow_vertical = 1

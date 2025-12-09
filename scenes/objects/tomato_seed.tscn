@@ -1,0 +1,58 @@
+[gd_scene load_steps=8 format=3 uid="uid://bn4frk61mrhp"]
+
+[ext_resource type="Texture2D" uid="uid://b2rm6jal64flm" path="res://assets/game/objects/basic_plants.png" id="1_0vkul"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0vkul"]
+atlas = ExtResource("1_0vkul")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nmmcv"]
+atlas = ExtResource("1_0vkul")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yscqu"]
+atlas = ExtResource("1_0vkul")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q2jri"]
+atlas = ExtResource("1_0vkul")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l5t8n"]
+atlas = ExtResource("1_0vkul")
+region = Rect2(64, 16, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nmmcv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0vkul")
+}],
+"loop": false,
+"name": &"default",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nmmcv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yscqu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q2jri")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l5t8n")
+}],
+"loop": false,
+"name": &"grown",
+"speed": 1.0
+}]
+
+[node name="Tomato" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_nmmcv")
+animation = &"grown"
+autoplay = "default"
+frame = 3
+frame_progress = 1.0

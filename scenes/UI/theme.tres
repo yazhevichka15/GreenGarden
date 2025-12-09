@@ -1,0 +1,164 @@
+[gd_resource type="Theme" load_steps=31 format=3 uid="uid://bqmc4cpdbtalc"]
+
+[ext_resource type="Texture2D" uid="uid://dopwcn3ry6ykh" path="res://assets/UI/basic_ui_elements.png" id="1_gjbod"]
+[ext_resource type="FontVariation" uid="uid://brvyoc43snn6e" path="res://assets/fonts/pixel_font_variation.tres" id="2_gjbod"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cqcnm"]
+atlas = ExtResource("1_gjbod")
+region = Rect2(201, 105, 30, 30)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v84ch"]
+texture = SubResource("AtlasTexture_cqcnm")
+texture_margin_left = 8.0
+texture_margin_top = 7.0
+texture_margin_right = 7.0
+texture_margin_bottom = 7.0
+region_rect = Rect2(0, 0, 30, 30)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bw7g4"]
+load_path = "res://.godot/imported/basic_ui_elements.png-da382a8a04bc010bd72abc73b02ab0ea.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ekkkr"]
+atlas = SubResource("CompressedTexture2D_bw7g4")
+region = Rect2(837, 100, 22, 24)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ynmkx"]
+texture = SubResource("AtlasTexture_ekkkr")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bw7g4"]
+atlas = ExtResource("1_gjbod")
+region = Rect2(869, 102, 22, 22)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ekkkr"]
+texture = SubResource("AtlasTexture_bw7g4")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_6c3sj"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-bf2b9bae7639a80c22ddd29682f75ee3.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4uqg6"]
+atlas = SubResource("CompressedTexture2D_6c3sj")
+region = Rect2(11, 59, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qoalt"]
+texture = SubResource("AtlasTexture_4uqg6")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_d522j"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-bf2b9bae7639a80c22ddd29682f75ee3.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_860jl"]
+atlas = SubResource("CompressedTexture2D_d522j")
+region = Rect2(11, 107, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_np1x8"]
+texture = SubResource("AtlasTexture_860jl")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iljed"]
+atlas = ExtResource("1_gjbod")
+region = Rect2(11, 155, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hh48k"]
+texture = SubResource("AtlasTexture_iljed")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gjfte"]
+atlas = ExtResource("1_gjbod")
+region = Rect2(107, 59, 26, 26)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2p8bc"]
+texture = SubResource("AtlasTexture_gjfte")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_v84ch"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-bf2b9bae7639a80c22ddd29682f75ee3.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oci2t"]
+atlas = SubResource("CompressedTexture2D_v84ch")
+region = Rect2(11, 107, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iljed"]
+texture = SubResource("AtlasTexture_oci2t")
+texture_margin_left = 8.0
+texture_margin_bottom = 2.0
+region_rect = Rect2(0, 0, 26, 28)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_cqcnm"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-bf2b9bae7639a80c22ddd29682f75ee3.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v84ch"]
+atlas = SubResource("CompressedTexture2D_cqcnm")
+region = Rect2(59, 107, 26, 26)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_oci2t"]
+texture = SubResource("AtlasTexture_v84ch")
+region_rect = Rect2(0, 0, 26, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gjbod"]
+atlas = ExtResource("1_gjbod")
+region = Rect2(107, 107, 26, 26)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1m12o"]
+texture = SubResource("AtlasTexture_gjbod")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+region_rect = Rect2(0, 0, 26, 26)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gjbod"]
+load_path = "res://.godot/imported/Sprite sheet for Basic Pack.png-bf2b9bae7639a80c22ddd29682f75ee3.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1m12o"]
+atlas = SubResource("CompressedTexture2D_gjbod")
+region = Rect2(11, 107, 26, 28)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gjfte"]
+texture = SubResource("AtlasTexture_1m12o")
+region_rect = Rect2(0, 0, 26, 28)
+
+[resource]
+DarkWoodPanel/base_type = &"PanelContainer"
+DarkWoodPanel/styles/panel = SubResource("StyleBoxTexture_v84ch")
+EButton/base_type = &"Label"
+ExitButton/base_type = &"Button"
+ExitButton/styles/focus = SubResource("StyleBoxTexture_ynmkx")
+ExitButton/styles/hover = SubResource("StyleBoxTexture_ynmkx")
+ExitButton/styles/normal = SubResource("StyleBoxTexture_ekkkr")
+ExitButton/styles/pressed = SubResource("StyleBoxTexture_ynmkx")
+GameMenuButton/base_type = &"Button"
+GameMenuButton/font_sizes/font_size = 12
+GameMenuButton/styles/focus = SubResource("StyleBoxTexture_qoalt")
+GameMenuButton/styles/hover = SubResource("StyleBoxTexture_np1x8")
+GameMenuButton/styles/normal = SubResource("StyleBoxTexture_hh48k")
+GameMenuButton/styles/pressed = SubResource("StyleBoxTexture_qoalt")
+GameName/base_type = &"Label"
+GameName/constants/line_spacing = 10
+GameName/font_sizes/font_size = 40
+GameName/fonts/font = ExtResource("2_gjbod")
+InventoryItem/base_type = &"PanelContainer"
+InventoryItem/styles/panel = SubResource("StyleBoxTexture_2p8bc")
+LabelInventory/base_type = &"Label"
+LabelInventory/font_sizes/font_size = 10
+LabelInventory/fonts/font = ExtResource("2_gjbod")
+MarginContainer/constants/margin_bottom = 15
+MarginContainer/constants/margin_left = 15
+MarginContainer/constants/margin_right = 15
+MarginContainer/constants/margin_top = 15
+ToolButton/base_type = &"Button"
+ToolButton/styles/focus = SubResource("StyleBoxTexture_iljed")
+ToolButton/styles/hover = SubResource("StyleBoxTexture_oci2t")
+ToolButton/styles/normal = SubResource("StyleBoxTexture_1m12o")
+ToolButton/styles/pressed = SubResource("StyleBoxTexture_gjfte")

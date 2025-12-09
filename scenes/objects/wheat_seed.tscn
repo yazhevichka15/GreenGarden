@@ -1,0 +1,58 @@
+[gd_scene load_steps=8 format=3 uid="uid://7d36jmo2nr26"]
+
+[ext_resource type="Texture2D" uid="uid://b2rm6jal64flm" path="res://assets/game/objects/basic_plants.png" id="1_5pu3e"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5pu3e"]
+atlas = ExtResource("1_5pu3e")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1qktq"]
+atlas = ExtResource("1_5pu3e")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_im6h4"]
+atlas = ExtResource("1_5pu3e")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8igem"]
+atlas = ExtResource("1_5pu3e")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ljjho"]
+atlas = ExtResource("1_5pu3e")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cf5mt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5pu3e")
+}],
+"loop": false,
+"name": &"default",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1qktq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_im6h4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8igem")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ljjho")
+}],
+"loop": false,
+"name": &"grown",
+"speed": 1.0
+}]
+
+[node name="Wheat" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_cf5mt")
+animation = &"grown"
+autoplay = "default"
+frame = 3
+frame_progress = 1.0

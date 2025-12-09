@@ -1,0 +1,194 @@
+[gd_resource type="TileSet" load_steps=17 format=3 uid="uid://cw7v3pnojb2p8"]
+
+[ext_resource type="Texture2D" uid="uid://cx0rcjgexlvjf" path="res://assets/game/tilesets/wooden_house_walls.png" id="1_32s2l"]
+[ext_resource type="Texture2D" uid="uid://drxxp6v7csww3" path="res://assets/game/objects/basic_furniture.png" id="2_4levs"]
+[ext_resource type="Texture2D" uid="uid://drh1hnr56qgbu" path="res://assets/game/objects/furnitures.png" id="3_mr362"]
+[ext_resource type="Texture2D" uid="uid://dl4bd330ibiwi" path="res://assets/game/objects/smal_items.png" id="4_7xvlf"]
+[ext_resource type="PackedScene" uid="uid://dfm1clv6gpf73" path="res://scenes/houses/door.tscn" id="5_h0o5d"]
+[ext_resource type="Texture2D" uid="uid://de4881515jno6" path="res://assets/game/objects/floor.png" id="6_s8fth"]
+[ext_resource type="Texture2D" uid="uid://dh1b0gj06xlpy" path="res://assets/game/objects/interior.png" id="7_8k5kj"]
+[ext_resource type="Texture2D" uid="uid://cnd5jsg4cv5qy" path="res://assets/game/objects/interior2.png" id="8_j3u3g"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ittw0"]
+texture = ExtResource("1_32s2l")
+1:1/0 = 0
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(2.7878094, -8, 8, -8, 8, 8, 2.607952, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -3, -8, -3, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -3, -8, -3, 8, -8, 8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -3, -8, -3, 8, -8, 8)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(2.7878094, -8, 8, -8, 8, 8, 2.607952, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(2.7878094, -8, 8, -8, 8, 8, 2.607952, 8)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sftfv"]
+texture = ExtResource("2_4levs")
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(6.5, -6.5, 6.5, 4.5, -6.5, 4.5, -6.5, -6.5)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-2.5, -8, 3.5, -8, 3.5, -2, 6, -1.5, 2, 6.5, -1, 6.5, -4.5, -1.5, -2.5, -2)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1.5, -6.5, 2.5, -6.5, 2.5, -3.5, 2.5, 0.5, 1, 5, -1, 5, -3.5, -3.5)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-3, -3.5, 3.5, -3.5, 1, 4.5, -1, 4.5)
+5:3/0 = 0
+0:1/size_in_atlas = Vector2i(1, 2)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.5, 15.5, -6, -5, -4, -6.5, -2.5, -4.5, 3, -5, 4.5, -6.5, 6, -4, 6, 15)
+3:5/size_in_atlas = Vector2i(2, 1)
+3:5/0 = 0
+6:3/0 = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-5.5, -5, -5.5, 6.5, 6, 6.5, 6, -5)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -8, -8, 8, 6, 8, 6.5, -8)
+1:0/0 = 0
+2:0/0 = 0
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-5, -8, -4.5, 5, 4.5, 5, 4, -3, -1, -3, -1, -8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(5, -8, 4.5, 5, -4.5, 5, -4, -3, 1, -3, 1, -8)
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(4, -6, 4.5, 5, -4.5, 5, -4, -3, -4.5, -6)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(4, -3, 4.5, 5, -4.5, 5, -4, -3)
+4:3/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h0o5d"]
+texture = ExtResource("3_mr362")
+1:7/0 = 0
+1:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 8, 3.5, -6, 3.5, -6.5, -8)
+2:7/0 = 0
+2:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 8, 3.5, -8, 3.5, -8, -8)
+3:7/0 = 0
+3:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(6, -8, 6, 3.5, -8, 3.5, -8, -8)
+5:5/0 = 0
+5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(6, -6, 6, 4, -6, 4, -6, -6)
+6:5/0 = 0
+6:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-3, -6.5, 4, -6.5, 6, -0.5, 3.5, 8, -3.5, 8, -6, -0.5)
+8:4/0 = 0
+5:4/0 = 0
+1:1/size_in_atlas = Vector2i(2, 2)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(14, -6.5, 15, 4.5, -14.5, 4.5, -14.5, -6.5)
+7:5/0 = 0
+3:1/size_in_atlas = Vector2i(2, 2)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-14.5, -6.5, 14.5, -6.5, 14.5, 4.5, -14.5, 4.5)
+3:4/size_in_atlas = Vector2i(2, 2)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15.5, -15.5, 15.5, -15.5, 15.5, 12.5, -15.5, 12.5)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sqwgv"]
+texture = ExtResource("4_7xvlf")
+6:7/0 = 0
+6:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(6, -3, 6, 4, -6, 4, -6, -3)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-3, -4, 5, -4, 8, 0.5, 4.5, 6, -2.5, 6, -6, 0.5)
+7:1/0 = 0
+6:3/0 = 0
+6:1/0 = 0
+5:4/0 = 0
+6:5/0 = 0
+5:6/0 = 0
+7:7/0 = 0
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-5.5, -4.5, 5, -4.5, 5.5, 6.5, -5.5, 6.5)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_y4tmc"]
+scenes/1/scene = ExtResource("5_h0o5d")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nfkiv"]
+texture = ExtResource("6_s8fth")
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+8:6/0 = 0
+8:7/0 = 0
+7:7/0 = 0
+6:7/0 = 0
+6:6/0 = 0
+5:6/0 = 0
+5:7/0 = 0
+7:6/0 = 0
+9:5/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+11:6/0 = 0
+11:5/0 = 0
+10:5/0 = 0
+12:5/0 = 0
+12:6/0 = 0
+12:7/0 = 0
+9:7/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_oxsc8"]
+texture = ExtResource("7_8k5kj")
+0:10/size_in_atlas = Vector2i(1, 2)
+0:10/0 = 0
+0:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(3.5, -8, 4, 14.5, -3, 14.5, -3.5, -3)
+10:2/size_in_atlas = Vector2i(3, 2)
+10:2/0 = 0
+8:0/size_in_atlas = Vector2i(1, 2)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(7, -11, 6.5, 14.5, -6.5, 15, -8, -11)
+0:12/size_in_atlas = Vector2i(2, 4)
+0:12/0 = 0
+0:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15, -27, -8.5, -26.5, -7.5, -22, 6.5, -22.5, 6.5, 24, -12.5, 24.5, -14, 17.5, -15.5, 12.5)
+3:2/size_in_atlas = Vector2i(2, 2)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-14.5, -12, 14.5, -12.5, 14.5, -4.5, 14.5, 5, -14, 3.5)
+6:7/size_in_atlas = Vector2i(1, 3)
+6:7/0 = 0
+0:16/size_in_atlas = Vector2i(1, 2)
+0:16/0 = 0
+0:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-3, 11, 3, 11, 3, 8, 0.5, 8, 1.5, 3, 8, -1, 4, -8, 1, -11.5, -4, -8, -5.5, -0.5, -1, 2.5, -1, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_x4y1v"]
+texture = ExtResource("8_j3u3g")
+0:10/size_in_atlas = Vector2i(1, 2)
+0:10/0 = 0
+0:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4, -8, 4, -8, 3.5, 14, -3.5, 14)
+8:2/size_in_atlas = Vector2i(2, 1)
+8:2/0 = 0
+10:2/size_in_atlas = Vector2i(3, 2)
+10:2/0 = 0
+12:1/0 = 0
+0:16/size_in_atlas = Vector2i(1, 2)
+0:16/0 = 0
+0:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-3.5, -11, 4, -10.5, 6, -0.5, 2, 3.5, 3.5, 12, -2.5, 11.5, -0.5, 3.5, -5, -0.5)
+5:2/size_in_atlas = Vector2i(2, 2)
+5:2/0 = 0
+
+[resource]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_ittw0")
+sources/1 = SubResource("TileSetAtlasSource_sftfv")
+sources/5 = SubResource("TileSetAtlasSource_nfkiv")
+sources/6 = SubResource("TileSetAtlasSource_oxsc8")
+sources/8 = SubResource("TileSetAtlasSource_x4y1v")
+sources/11 = SubResource("TileSetAtlasSource_h0o5d")
+sources/14 = SubResource("TileSetAtlasSource_sqwgv")
+sources/18 = SubResource("TileSetScenesCollectionSource_y4tmc")

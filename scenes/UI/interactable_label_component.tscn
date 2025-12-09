@@ -1,0 +1,47 @@
+[gd_scene load_steps=5 format=3 uid="uid://cvv5xwkgcttif"]
+
+[ext_resource type="Texture2D" uid="uid://dopwcn3ry6ykh" path="res://assets/UI/basic_ui_elements.png" id="1_n01ss"]
+[ext_resource type="Texture2D" uid="uid://ddcx58s6y2olm" path="res://assets/game/objects/egg_item.png" id="2_qi3an"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qi3an"]
+atlas = ExtResource("1_n01ss")
+region = Rect2(375, 104, 18, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4m7hw"]
+atlas = ExtResource("2_qi3an")
+region = Rect2(1, 1, 14, 14)
+
+[node name="InteractableLabelComponent" type="Control"]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -621.0
+offset_bottom = -338.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 20.0
+offset_bottom = 19.0
+texture = SubResource("AtlasTexture_qi3an")
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 2.0
+offset_right = 17.0
+offset_bottom = 16.0
+texture = SubResource("AtlasTexture_4m7hw")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 3.0
+offset_right = 17.0
+offset_bottom = 15.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 8
+text = "3"

@@ -1,0 +1,24 @@
+res://scenes/levels/test_level.tscn
+res://tilesets/house_tile_sets.tres
+res://tilesets/game_scene_tilemap.tres
+res://scenes/UI/theme.tres
+res://scenes/components/crop_cursor_component.gd
+res://scenes/UI/tools_panel.gd
+res://scenes/UI/tools_panel.tscn
+res://scenes/objects/wheat.tscn
+res://scenes/objects/tomato.tscn
+res://scenes/objects/tomato_seed.tscn
+res://scenes/objects/wheat_seed.tscn
+res://scenes/components/water_cursor_component.gd
+res://scenes/characters/guide cat (white)/idle_state.gd
+res://scenes/characters/guide cat (white)/walk_state.gd
+res://scenes/characters/guide cat (white)/white_cat.gd
+res://scenes/characters/guide cat (white)/white_cat.tscn
+res://scenes/characters/guide cat (white)/guide_white_cat.tscn
+res://scenes/UI/interactable_label_component.tscn
+res://scenes/characters/guide cat (white)/guide_white_cat.gd
+res://scenes/UI/invenory_panel.tscn
+res://scenes/UI/quest_label.tscn
+res://scripts/globals/inventory_manager.gd
+res://scenes/levels/background_level.tscn
+res://scenes/houses/small_house.tscn

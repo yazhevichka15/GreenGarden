@@ -1,0 +1,58 @@
+[gd_scene load_steps=5 format=3 uid="uid://cq3t4x0clcqod"]
+
+[ext_resource type="PackedScene" uid="uid://cs733kdnswewj" path="res://scenes/UI/tools_panel.tscn" id="1_5o1fi"]
+[ext_resource type="Script" uid="uid://gmqcjr0ef6uo" path="res://scenes/UI/game_screen.gd" id="1_ht8k8"]
+[ext_resource type="Theme" uid="uid://bqmc4cpdbtalc" path="res://scenes/UI/theme.tres" id="1_neq6m"]
+[ext_resource type="PackedScene" uid="uid://2jtkccsir6i0" path="res://scenes/UI/invenory_panel.tscn" id="3_0og60"]
+
+[node name="GameScreen" type="CanvasLayer"]
+script = ExtResource("1_ht8k8")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -63.5
+offset_top = -74.0
+offset_right = 63.5
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+theme = ExtResource("1_neq6m")
+
+[node name="ToolsPanel" parent="MarginContainer" instance=ExtResource("1_5o1fi")]
+layout_mode = 2
+
+[node name="MarginContainer1" type="MarginContainer" parent="."]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -79.5
+offset_right = 79.0
+offset_bottom = 79.5
+grow_vertical = 2
+size_flags_horizontal = 4
+theme = ExtResource("1_neq6m")
+
+[node name="InventoryPanel" parent="MarginContainer1" instance=ExtResource("3_0og60")]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="MarginContainer2" type="MarginContainer" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -60.0
+offset_bottom = 60.0
+grow_horizontal = 0
+size_flags_horizontal = 8
+size_flags_vertical = 0
+theme = ExtResource("1_neq6m")
+
+[node name="ExitButton" type="Button" parent="MarginContainer2"]
+layout_mode = 2
+theme_type_variation = &"ExitButton"
+
+[connection signal="pressed" from="MarginContainer2/ExitButton" to="." method="_on_exit_button_pressed"]

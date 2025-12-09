@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://c1gmafvg3s25"]
+
+[ext_resource type="Texture2D" uid="uid://dwph2b31jdyas" path="res://assets/game/objects/wheat.png" id="1_4bm26"]
+[ext_resource type="PackedScene" uid="uid://byskns0nwn7d3" path="res://scenes/components/collectable_component.tscn" id="2_0ifl4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nqkap"]
+atlas = ExtResource("1_4bm26")
+region = Rect2(1, 1, 14, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h1788"]
+size = Vector2(7, 9)
+
+[node name="Wheat" type="Sprite2D"]
+texture = SubResource("AtlasTexture_nqkap")
+
+[node name="CollectableComponent" parent="." instance=ExtResource("2_0ifl4")]
+y_sort_enabled = true
+collectable_name = "Wheat"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollectableComponent"]
+position = Vector2(-0.5, -0.5)
+shape = SubResource("RectangleShape2D_h1788")
+debug_color = Color(0, 0.61684626, 0.59257895, 0.41960785)

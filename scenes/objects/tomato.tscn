@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://b38vw1txtdf4o"]
+
+[ext_resource type="Texture2D" uid="uid://beyab4tsp0e41" path="res://assets/game/objects/tomato.png" id="1_n1ylb"]
+[ext_resource type="PackedScene" uid="uid://byskns0nwn7d3" path="res://scenes/components/collectable_component.tscn" id="2_smv64"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nqkap"]
+atlas = ExtResource("1_n1ylb")
+region = Rect2(0, 0, 14, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h1788"]
+size = Vector2(6, 9)
+
+[node name="Tomato" type="Sprite2D"]
+texture = SubResource("AtlasTexture_nqkap")
+
+[node name="CollectableComponent" parent="." instance=ExtResource("2_smv64")]
+y_sort_enabled = true
+collectable_name = "Tomato"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollectableComponent"]
+position = Vector2(-1, -1.5)
+shape = SubResource("RectangleShape2D_h1788")
+debug_color = Color(0, 0.61684626, 0.59257895, 0.41960785)

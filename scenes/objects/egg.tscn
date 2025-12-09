@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://c8c76xwqhg42r"]
+
+[ext_resource type="Texture2D" uid="uid://ddcx58s6y2olm" path="res://assets/game/objects/egg_item.png" id="1_h452w"]
+[ext_resource type="PackedScene" uid="uid://byskns0nwn7d3" path="res://scenes/components/collectable_component.tscn" id="2_twloa"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nqkap"]
+atlas = ExtResource("1_h452w")
+region = Rect2(1, 1, 14, 14)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nqkap"]
+radius = 8.0
+
+[node name="Egg" type="Sprite2D"]
+scale = Vector2(0.5, 0.5)
+texture = SubResource("AtlasTexture_nqkap")
+
+[node name="CollectableComponent" parent="." instance=ExtResource("2_twloa")]
+y_sort_enabled = true
+collectable_name = "Egg"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollectableComponent"]
+shape = SubResource("CircleShape2D_nqkap")
+debug_color = Color(0, 0.61684626, 0.59257895, 0.41960785)
